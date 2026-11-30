@@ -102,7 +102,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
 <h2>収集する情報</h2>
 <p>本アプリの開発者は、個人を特定できる情報を含め、<strong>利用者のデータを一切収集しません</strong>。また、本アプリが利用者のデータを開発者または第三者のサーバーへ送信することもありません。録音および文字起こしの結果は、利用者の端末内に保存されます。詳細は次のとおりです。</p>
 <ul>
-  <li><strong>音声・動画</strong>：録音した音声および選択した動画は、文字起こしのために端末内でのみ処理されます。録音は、後から聞き直せるよう端末内に保存されます（設定の「録音を端末に保存する」をオフにした場合は保存されません）。保存された音声は、対応する履歴を削除すると同時に削除されます。また、設定からまとめて削除することもできます。本アプリが音声または動画を端末外へ送信することはありません（Apple Watch との受け渡しおよび端末のバックアップについては、下記のとおりです）。</li>
+  <li><strong>音声・動画</strong>：録音した音声および選択した動画は、文字起こしのために端末内でのみ処理されます。録音は、後から聞き直せるよう端末内に保存されます（設定の「録音を端末に保存する」をオフにした場合は保存されません）。ただし、バージョン 1.15 以降では、iPhone で録音したもののうち文字起こしが完了しなかった録音（文字起こしの失敗・取り消し、利用制限による中断、処理中のアプリの終了等によるもの）は、録り直しができないため、この設定にかかわらず「未処理の録音」として端末内に保存され、利用者が文字起こしを完了するか削除するまで残ります。保存された音声は、対応する履歴を削除すると同時に削除されます。また、設定からまとめて削除すること、および「未処理の録音」の画面から個別に削除することもできます。本アプリが音声または動画を端末外へ送信することはありません（Apple Watch との受け渡しおよび端末のバックアップについては、下記のとおりです）。</li>
   <li><strong>他のアプリから受け取ったファイル</strong>：共有パネルから音声または動画が渡された場合、当該ファイルは、本アプリおよびその共有拡張機能のみが読み取れる端末内の領域（App Group コンテナ）に一時的に置かれ、本アプリが取り込んだ時点でその領域から削除されます。ファイルを受け取る部分は、通信および文字起こしを行わず、渡されたファイル以外にはアクセスしません。「このアプリで開く」から渡されたファイルは、本アプリが直接受け取ります。取り込みのために作成した一時的な複製は、処理の完了後に削除されます。取り込まれずに残ったファイルは、共有の領域では 3 日、本アプリの一時領域では 1 日を経過した後、次に本アプリを開いた時点で自動的に削除されます。これらはいずれも端末内にのみ存在し、端末外へ送信されることはありません。</li>
   <li><strong>Apple Watch</strong>：Apple Watch で付けた印、Apple Watch のみで録音した音声、および速記メモの音声は、Apple の端末間通信の仕組み（Watch Connectivity）により iPhone へ直接送られます。また、iPhone からは、録音中であるかどうか（録音の開始時刻および印の数を含みます）、購入状態（Pro であるかどうか）、および最近の速記メモの見出し（最大 3 件）が Apple Watch へ送られ、このうち購入状態と見出しは Apple Watch 内に保存されます。いずれもサーバーを経由することはありません。</li>
   <li><strong>文字起こしの結果（履歴）</strong>：作成されたテキストは利用者の端末内に保存され、開発者がこれにアクセスすることはできません。</li>
@@ -124,7 +124,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
   <li><strong>マイク</strong>：録音した音声を文字起こしするために使用します。</li>
   <li><strong>写真ライブラリ</strong>：本アプリは写真ライブラリへのアクセス許可を求めません。動画は、iOS の写真選択画面で利用者が選択したもののみを受け取り、その音声を取り出して文字起こしします。それ以外の写真および動画を読み取ることはありません。</li>
   <li><strong>マイク（Apple Watch）</strong>：Apple Watch のみで録音する場合、および速記メモを録音する場合に使用します。iPhone とは別に、Apple Watch 側で許可を求めます。</li>
-  <li><strong>通知</strong>：本アプリを開いていない間に速記メモが届いたことをお知らせするために使用します。通知は端末内で作成され、外部のサーバーから送信されることはありません。通知を許可しない場合でも、速記メモは使用できます。</li>
+  <li><strong>通知</strong>：本アプリを開いていない間に速記メモが届いたこと、および Apple Watch から届いた音声を iPhone に保存できなかったこと（バージョン 1.15 以降）をお知らせするために使用します。通知は端末内で作成され、外部のサーバーから送信されることはありません。通知を許可しない場合でも、速記メモは使用できます。</li>
   <li><strong>カレンダー</strong>：本アプリはカレンダーへのアクセス許可を求めません。速記メモから予定を作成する場合は iOS の予定作成画面を表示するのみであり、予定を保存するかどうかは利用者が決定します。本アプリがカレンダーの内容を読み取ることはありません。</li>
 </ul>
 <p>いずれの権限も端末内の処理にのみ使用され、本アプリが取得した音声または動画を外部へ送信することはありません。</p>
@@ -149,7 +149,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
 <h2>Information We Collect</h2>
 <p>The developer of the App <strong>does not collect any of your data</strong>, including personally identifiable information. Nor does the App transmit your data to servers operated by the developer or by any third party. Recordings and transcription results are stored on your device. The details are as follows.</p>
 <ul>
-  <li><strong>Audio and video</strong>: Audio you record and videos you select are processed solely on your device for the purpose of transcription. Recordings are stored on your device so that you can listen to them again later (they are not stored if “Keep recordings on this device” is turned off in Settings). Stored audio is deleted at the same time as the corresponding history entry is deleted. You can also delete all stored audio at once from Settings. The App does not transmit audio or video off your device (transfers to and from Apple Watch and device backups are described below).</li>
+  <li><strong>Audio and video</strong>: Audio you record and videos you select are processed solely on your device for the purpose of transcription. Recordings are stored on your device so that you can listen to them again later (they are not stored if “Keep recordings on this device” is turned off in Settings). However, from version 1.15 onward, recordings made on iPhone whose transcription has not been completed (for example, because transcription failed or was cancelled, was stopped by a usage limit, or the App was terminated during processing) cannot be recorded again, and are therefore stored on your device as “Unprocessed recordings” regardless of this setting until you complete the transcription or delete them. Stored audio is deleted at the same time as the corresponding history entry is deleted. You can also delete all stored audio at once from Settings, or delete individual recordings from the “Unprocessed recordings” screen. The App does not transmit audio or video off your device (transfers to and from Apple Watch and device backups are described below).</li>
   <li><strong>Files received from other apps</strong>: When an audio or video file is handed to the App from the share sheet, the file is temporarily placed in an on-device area that only the App and its share extension can read (an App Group container), and is removed from that area when the App imports it. The component that receives files performs no network communication and no transcription, and does not access anything other than the file handed to it. Files handed over through “Open in” are received directly by the App. Temporary copies created for import are deleted after processing is complete. Files that remain without being imported are automatically deleted the next time you open the App, once 3 days have passed in the shared area or 1 day has passed in the App’s temporary area. All of these files exist only on your device and are never transmitted off your device.</li>
   <li><strong>Apple Watch</strong>: Markers you add on Apple Watch, audio recorded on Apple Watch alone, and Quick Note audio are sent directly to your iPhone through Apple’s device-to-device communication framework (Watch Connectivity). In addition, your iPhone sends Apple Watch information on whether a recording is in progress (including the recording start time and the number of markers), your purchase status (whether you have Pro), and the titles of your most recent quick notes (up to 3); of these, the purchase status and the titles are stored on Apple Watch. None of this information passes through a server.</li>
   <li><strong>Transcription results (history)</strong>: The text generated is stored on your device, and the developer cannot access it.</li>
@@ -171,7 +171,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
   <li><strong>Microphone</strong>: Used to transcribe the audio you record.</li>
   <li><strong>Photo Library</strong>: The App does not request access to your photo library. The App receives only the videos you select in the iOS photo picker, and extracts and transcribes their audio. The App does not read any other photos or videos.</li>
   <li><strong>Microphone (Apple Watch)</strong>: Used when recording on Apple Watch alone and when recording quick notes. Apple Watch requests this permission separately from iPhone.</li>
-  <li><strong>Notifications</strong>: Used to notify you that quick notes have arrived while the App is not open. Notifications are created on your device and are not sent from any external server. You can use Quick Note even if you do not allow notifications.</li>
+  <li><strong>Notifications</strong>: Used to notify you that quick notes have arrived while the App is not open, and (from version 1.15 onward) that audio sent from Apple Watch could not be saved to your iPhone. Notifications are created on your device and are not sent from any external server. You can use Quick Note even if you do not allow notifications.</li>
   <li><strong>Calendar</strong>: The App does not request access to your calendar. When you create an event from a quick note, the App only displays the iOS event editor, and you decide whether to save the event. The App does not read the contents of your calendar.</li>
 </ul>
 <p>All of these permissions are used only for processing on your device, and the App does not transmit the audio or video it obtains externally.</p>
@@ -196,7 +196,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
 <h2>收集的信息</h2>
 <p>本应用的开发者<strong>不收集您的任何数据</strong>，包括可识别个人身份的信息。本应用亦不会将您的数据发送至开发者或第三方的服务器。录音及转写结果均保存在您的设备上。详情如下。</p>
 <ul>
-  <li><strong>音频与视频</strong>：您录制的音频及所选的视频仅在您的设备上用于转写处理。录音将保存在您的设备上，以便日后重新收听（如在设置中关闭「把录音保存在本机」，则不予保存）。已保存的音频将在删除对应的历史记录时一并删除，您也可以在设置中统一删除。本应用不会将音频或视频发送至设备之外（与 Apple Watch 之间的传递以及设备备份，详见下文）。</li>
+  <li><strong>音频与视频</strong>：您录制的音频及所选的视频仅在您的设备上用于转写处理。录音将保存在您的设备上，以便日后重新收听（如在设置中关闭「把录音保存在本机」，则不予保存）。但自 1.15 版起，在 iPhone 上录制但未完成转写的录音（因转写失败或取消、因使用限制而中止、处理过程中本应用被终止等原因），由于无法重新录制，无论上述设置如何，均将作为「未处理的录音」保存在您的设备上，直至您完成转写或将其删除。已保存的音频将在删除对应的历史记录时一并删除；您也可以在设置中统一删除，或在「未处理的录音」画面中逐条删除。本应用不会将音频或视频发送至设备之外（与 Apple Watch 之间的传递以及设备备份，详见下文）。</li>
   <li><strong>从其他 App 接收的文件</strong>：通过共享表单传入音频或视频时，该文件将临时存放于设备上仅本应用及其共享扩展可读取的区域（App Group 容器），并在本应用导入该文件时从该区域删除。负责接收文件的部分不进行联网或转写，亦不访问所传入文件以外的任何内容。通过「用其他 App 打开」传入的文件由本应用直接接收；为导入而创建的临时副本将在处理完成后删除。未被导入而残留的文件，在共享区域中超过 3 天、在本应用的临时区域中超过 1 天后，将于下次打开本应用时自动删除。上述文件均仅存在于您的设备上，不会被发送至设备之外。</li>
   <li><strong>Apple Watch</strong>：在 Apple Watch 上添加的标记、仅使用 Apple Watch 录制的音频以及速记的音频，将通过 Apple 的设备间通信机制（Watch Connectivity）直接发送至 iPhone。此外，iPhone 会向 Apple Watch 发送是否正在录音（包括录音的开始时间及标记的数量）、购买状态（是否为 Pro）以及最近速记的标题（最多 3 条），其中购买状态与标题将保存在 Apple Watch 上。上述传递均不经过任何服务器。</li>
   <li><strong>转写结果（历史记录）</strong>：生成的文本保存在您的设备上，开发者无法访问。</li>
@@ -218,7 +218,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
   <li><strong>麦克风</strong>：用于转写您录制的音频。</li>
   <li><strong>照片图库</strong>：本应用不请求照片图库的访问权限。本应用仅接收您在 iOS 照片选择界面中选择的视频，并提取其音频进行转写，不会读取其他任何照片或视频。</li>
   <li><strong>麦克风（Apple Watch）</strong>：用于仅使用 Apple Watch 录音以及录制速记的情形。Apple Watch 将独立于 iPhone 另行请求授权。</li>
-  <li><strong>通知</strong>：用于在本应用未打开期间告知您收到了速记。通知在您的设备上生成，不会从外部服务器发送。即使不允许通知，您仍可使用速记。</li>
+  <li><strong>通知</strong>：用于在本应用未打开期间告知您收到了速记，以及（自 1.15 版起）告知您 Apple Watch 发来的音频未能保存到 iPhone。通知在您的设备上生成，不会从外部服务器发送。即使不允许通知，您仍可使用速记。</li>
   <li><strong>日历</strong>：本应用不请求日历的访问权限。从速记创建日程时，本应用仅显示 iOS 的日程创建界面，是否保存日程由您决定。本应用不会读取您的日历内容。</li>
 </ul>
 <p>上述权限均仅用于设备上的处理，本应用不会将所获取的音频或视频发送至外部。</p>
@@ -243,7 +243,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
 <h2>我們蒐集的資訊</h2>
 <p>本應用程式的開發者<strong>不會蒐集您的任何資料</strong>，包括可識別個人身分的資訊。此外，本應用程式亦不會將您的資料傳送至開發者或第三方的伺服器。錄音及轉寫結果均儲存於您的裝置內。詳情如下：</p>
 <ul>
-  <li><strong>音訊與影片</strong>：您錄製的音訊及選擇的影片，僅會為了轉寫而在裝置內處理。錄音會儲存在裝置內，以便您日後重新聆聽（若在設定中關閉「把錄音儲存在本機」，則不會儲存）。已儲存的音訊會在刪除對應的歷史記錄時一併刪除，您也可以從設定中一次全部刪除。本應用程式不會將音訊或影片傳送至裝置外（關於與 Apple Watch 之間的傳遞及裝置備份，請參閱下文）。</li>
+  <li><strong>音訊與影片</strong>：您錄製的音訊及選擇的影片，僅會為了轉寫而在裝置內處理。錄音會儲存在裝置內，以便您日後重新聆聽（若在設定中關閉「把錄音儲存在本機」，則不會儲存）。但自 1.15 版起，在 iPhone 上錄製但未完成轉寫的錄音（因轉寫失敗或取消、因使用限制而中止、處理過程中本應用程式被終止等原因），由於無法重新錄製，不論上述設定為何，皆會以「未處理的錄音」儲存在裝置內，直到您完成轉寫或將其刪除為止。已儲存的音訊會在刪除對應的歷史記錄時一併刪除；您也可以從設定中一次全部刪除，或在「未處理的錄音」畫面中逐筆刪除。本應用程式不會將音訊或影片傳送至裝置外（關於與 Apple Watch 之間的傳遞及裝置備份，請參閱下文）。</li>
   <li><strong>從其他應用程式接收的檔案</strong>：透過分享表單傳入音訊或影片時，該檔案會暫時放置於裝置內僅本應用程式及其分享延伸功能可讀取的區域（App Group 容器），並於本應用程式匯入時從該區域刪除。負責接收檔案的部分不會進行連線或轉寫，也不會存取所傳入檔案以外的任何內容。透過「用其他 App 開啟」傳入的檔案，則由本應用程式直接接收。為匯入而建立的暫存複本，會在處理完成後刪除。未被匯入而殘留的檔案，在共用區域中超過 3 天、在本應用程式的暫存區域中超過 1 天後，會於下次開啟本應用程式時自動刪除。上述檔案均僅存在於裝置內，不會傳送至裝置外。</li>
   <li><strong>Apple Watch</strong>：在 Apple Watch 上加上的標記、僅以 Apple Watch 錄製的音訊，以及速記的音訊，會透過 Apple 的裝置間通訊機制（Watch Connectivity）直接傳送至 iPhone。此外，iPhone 會將是否正在錄音（包括錄音的開始時間及標記數量）、購買狀態（是否為 Pro）以及最近速記的標題（最多 3 則）傳送至 Apple Watch，其中購買狀態及標題會儲存在 Apple Watch 內。上述傳送均不經由任何伺服器。</li>
   <li><strong>轉寫結果（歷史記錄）</strong>：產生的文字會儲存在您的裝置內，開發者無法存取。</li>
@@ -265,7 +265,7 @@ html[lang="zh-Hant"]{--font:"Noto Sans TC","PingFang TC","Noto Sans TC","Microso
   <li><strong>麥克風</strong>：用於轉寫您錄製的音訊。</li>
   <li><strong>照片圖庫</strong>：本應用程式不會要求照片圖庫的取用權限。影片僅接收您在 iOS 照片選擇畫面中選取的項目，並擷取其音訊進行轉寫。本應用程式不會讀取其他任何照片或影片。</li>
   <li><strong>麥克風（Apple Watch）</strong>：僅以 Apple Watch 錄音及錄製速記時使用。Apple Watch 會與 iPhone 分開，另行要求權限。</li>
-  <li><strong>通知</strong>：用於在本應用程式未開啟時，通知您已收到速記。通知在裝置內產生，不會從外部伺服器傳送。即使不允許通知，仍可使用速記。</li>
+  <li><strong>通知</strong>：用於在本應用程式未開啟時，通知您已收到速記，以及（自 1.15 版起）通知您 Apple Watch 傳來的音訊未能儲存到 iPhone。通知在裝置內產生，不會從外部伺服器傳送。即使不允許通知，仍可使用速記。</li>
   <li><strong>行事曆</strong>：本應用程式不會要求行事曆的取用權限。從速記建立行程時，僅會顯示 iOS 的行程建立畫面，是否儲存該行程由您決定。本應用程式不會讀取行事曆的內容。</li>
 </ul>
 <p>上述權限均僅用於裝置內的處理，本應用程式不會將所取得的音訊或影片傳送至外部。</p>
